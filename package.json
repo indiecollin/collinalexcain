@@ -1,0 +1,14 @@
+{
+  "name": "ai-nc",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "main": "downloader.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "tiktoken": "^1.0.22"
+  }
+}
